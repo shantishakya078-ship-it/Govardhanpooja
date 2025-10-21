@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Govardhan Puja!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #FF5F6D, #FFC371);
+            color: #4E342E;
+            text-align: center;
+            margin: 0;
+            padding: 25px;
+            overflow-x: hidden;
+        }
+
+        /* Firecrackers Container */
+        #fireworks-container {
+            position: fixed;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 9999;
+            pointer-events: none;
+        }
+
+        .main-container {
+            max-width: 600px;
+            margin: 20px auto;
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-25px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Ad Container Styling */
+        .ad-container {
+            margin: 20px auto;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.5);
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 80px;
+        }
+
+        .gif-container img {
+            max-width: 100%;
+            border-radius: 20px;
+            border: 4px solid white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin-bottom: 25px;
+        }
+
+        .wishes-box {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 30px 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+
+        h1 {
+            font-family: 'Kaushan Script', cursive;
+            color: #E65100;
+            font-weight: 400;
+            font-size: 3em;
+            margin-top: 0;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .divider {
+            font-size: 2em;
+            color: #E65100;
+            opacity: 0.7;
+            margin: -10px 0 10px 0;
+        }
+
+        .wishes p {
+            font-size: 1.1em;
+            line-height: 1.7;
+            color: #5D4037;
+            margin-bottom: 20px;
+        }
+
+        .share-section {
+            margin-top: 30px;
+        }
+
+        .share-button {
+            background: linear-gradient(45deg, #F57C00, #E65100);
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(230, 81, 0, 0.4);
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .share-button svg {
+            margin-right: 10px;
+        }
+
+        .share-button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(230, 81, 0, 0.5);
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #fff;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="fireworks-container"></div>
+
+    <div class="main-container">
+        <!-- Ad Position 1: Top ad (GIF se pehle) -->
+        <div class="ad-container">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : 'a48fba9ae0936105fcae8ea7fd986bfb',
+                    'format' : 'iframe',
+                    'height' : 60,
+                    'width' : 468,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/a48fba9ae0936105fcae8ea7fd986bfb/invoke.js"></script>
+        </div>
+
+        <div class="gif-container">
+            <img src="Govardhan.gif" alt="Govardhan GIF">
+        </div>
+
+        <div class="wishes-box">
+            <h1>Happy Govardhan Puja</h1>
+            <div class="divider">🦚</div>
+            <div class="wishes">
+                <p>Jaise Shri Krishna sabki raksha karte hain, waise hi aapka parivaar sada khush aur surakshit rahe. Govardhan Puja ki dher saari shubhkamnayein!</p>
+            </div>
+
+            <div class="share-section">
+                <button class="share-button" id="shareButton">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-share-2"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                    Share
+                </button>
+            </div>
+        </div>
+
+        <!-- Ad Position 2: Bottom ad (wishes ke baad) -->
+        <div class="ad-container">
+            <script type="text/javascript">
+                atOptions = {
+                    'key' : 'a48fba9ae0936105fcae8ea7fd986bfb',
+                    'format' : 'iframe',
+                    'height' : 60,
+                    'width' : 468,
+                    'params' : {}
+                };
+            </script>
+            <script type="text/javascript" src="//www.highperformanceformat.com/a48fba9ae0936105fcae8ea7fd986bfb/invoke.js"></script>
+        </div>
+
+        <div class="footer">
+            <p>Yeh wishes aapko kisi khaas ne bheji hain.</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.7/dist/index.umd.js"></script>
+
+    <script>
+        // Firecrackers effect code
+        const container = document.getElementById('fireworks-container');
+        const fireworks = new Fireworks.default(container, {
+            rocketsPoint: { min: 50, max: 50 },
+            hue: { min: 0, max: 360 },
+            delay: { min: 30, max: 60 },
+            speed: 2,
+            acceleration: 1.05,
+            friction: 0.97,
+            gravity: 1.5,
+            particles: 90,
+            traceSpeed: 3,
+            explosion: 5,
+        });
+
+        fireworks.start();
+        setTimeout(() => {
+            fireworks.stop();
+        }, 6000);
+
+        // Share button ka code
+        const shareButton = document.getElementById('shareButton');
+        const wishesText = `*Happy Govardhan Puja!* 🦚\n\nJaise Shri Krishna sabki raksha karte hain, waise hi aapka parivaar sada khush aur surakshit rahe. Govardhan Puja ki dher saari shubhkamnayein! 🙏✨`;
+
+        shareButton.addEventListener('click', async () => {
+            if (navigator.share) {
+                try {
+                    await navigator.share({
+                        title: 'Govardhan Puja ki Shubhkamnaye',
+                        text: wishesText
+                    });
+                } catch (error) {
+                    console.error('Sharing failed:', error);
+                }
+            } else {
+                try {
+                    await navigator.clipboard.writeText(wishesText);
+                    alert('Wishes copy ho gayi hain! Ab aap inhe WhatsApp ya kahin bhi paste kar sakte hain.');
+                } catch (err) {
+                    console.error('Failed to copy: ', err);
+                }
+            }
+        });
+    </script>
+</body>
+</html>
